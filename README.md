@@ -19,7 +19,7 @@ not "the water is unsafe".
 | File | What it does | Run it? |
 |---|---|---|
 | `tank_detector.py` | Main program. Receives readings, learns normal, runs all alert rules, logs everything | **Yes, always** |
-| `alert_popup.py` | Shows a pop-up window (with a beep) for each alert | Optional, second tab |
+| `alert_popup.py` | Shows a pop-up window (with a beep) for each alert | Yes for getting alerts, second tab |
 | `simulate_lab.py` | Runs the whole test plan on simulated data. No sensor or network needed | To check the code |
 | `mix_calc.py` | Works out how many mL of salt water to add for each leak test | Before lab tests |
 | `publish_readings.py` | Sensor-box program for a Raspberry Pi with its own TDS sensor | **Not needed**: Node-4 already publishes |
